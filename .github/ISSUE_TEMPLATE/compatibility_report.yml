@@ -1,0 +1,104 @@
+name: Compatibility report
+description: Report conflicts with other Minecraft mods, loaders, or supported versions.
+title: '[Compatibility] '
+body:
+- type: markdown
+  id: intro
+  attributes:
+    value: Please provide exact Minecraft, loader and mod versions. Never paste secrets or private source code.
+- type: dropdown
+  id: project
+  attributes:
+    label: ErythroCraft project
+    description: Choose the project affected by this report. Unreleased projects are listed too.
+    options:
+    - Forge Fixes
+    - NeoForge Fixes
+    - Pickup Arrow 2
+    - No Sneaking While Eating
+    - Early Core
+    - Early Core Probe
+    - Loader Core
+    - ClassloaderFix
+    - FunctionalGPU API
+    - Multi Resource Framework (MRF)
+    - Underground API / Underground Biomes Forged
+    - ReTerraForged Studio
+    - Scena (Minecraft port)
+    - ModdedMC Wiki / RF Wiki
+    - Other ErythroCraft Minecraft project
+  validations:
+    required: true
+- type: dropdown
+  id: loader
+  attributes:
+    label: Mod loader
+    options:
+    - Forge
+    - NeoForge
+    - Fabric
+    - Sinytra Connector
+    - Multiple loaders
+    - Not applicable / Unknown
+  validations:
+    required: true
+- type: input
+  id: minecraft_version
+  attributes:
+    label: Minecraft version
+    placeholder: e.g. 26.4 / 26.4.1
+  validations:
+    required: true
+- type: input
+  id: mod_version
+  attributes:
+    label: ErythroCraft mod version
+    description: Use the exact JAR version if known.
+    placeholder: e.g. 0.1.0 or 2.7.0
+  validations:
+    required: false
+- type: input
+  id: loader_version
+  attributes:
+    label: Mod loader version
+    placeholder: e.g. Forge 67.0.8 / NeoForge 26.4.1.7-beta
+  validations:
+    required: false
+- type: textarea
+  id: involved
+  attributes:
+    label: Other mod(s) or software involved
+    placeholder: Names and exact versions
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: Compatibility problem
+    placeholder: What fails when both components are installed?
+  validations:
+    required: true
+- type: textarea
+  id: isolated
+  attributes:
+    label: Isolation tests
+    description: Does it work with either mod installed alone? Provide the results of your comparison.
+  validations:
+    required: true
+- type: textarea
+  id: repro
+  attributes:
+    label: Steps to reproduce
+  validations:
+    required: true
+- type: textarea
+  id: logs
+  attributes:
+    label: Sanitized logs and screenshots
+- type: checkboxes
+  id: privacy
+  attributes:
+    label: Before submitting
+    options:
+    - label: I have removed passwords, access tokens, session IDs, and other private information from logs and screenshots.
+      required: true
