@@ -20,7 +20,7 @@ Select the **project** in the form. Both published and unreleased Minecraft proj
 - Loader Core
 - ClassloaderFix
 - FunctionalGPU API
-- Pickup Arrow 2
+- Pickup Arrows 2
 - Underground API / Underground Biomes 2
 - Multi Resource Framework (MRF)
 - No Sneaking While Eating
