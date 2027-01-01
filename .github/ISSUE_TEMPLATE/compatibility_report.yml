@@ -1,5 +1,6 @@
 name: Compatibility report
 description: Report conflicts with other Minecraft mods, loaders, or supported versions.
+labels: ['type:compatibility']
 title: '[Compatibility] '
 body:
 - type: markdown

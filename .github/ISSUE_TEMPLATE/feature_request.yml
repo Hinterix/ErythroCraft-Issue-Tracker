@@ -1,5 +1,6 @@
 name: Feature request
 description: Suggest an improvement or new feature for any ErythroCraft Minecraft project.
+labels: ['type:feature']
 title: '[Feature] '
 body:
 - type: markdown

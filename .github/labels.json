@@ -1,0 +1,192 @@
+[
+  {
+    "name": "type:bug",
+    "color": "d73a4a",
+    "description": "Reproducible defect or broken functionality"
+  },
+  {
+    "name": "type:compatibility",
+    "color": "fbca04",
+    "description": "Compatibility issue with a mod, loader or version"
+  },
+  {
+    "name": "type:feature",
+    "color": "a2eeef",
+    "description": "Feature or enhancement request"
+  },
+  {
+    "name": "status:needs-triage",
+    "color": "ededed",
+    "description": "Waiting for initial review"
+  },
+  {
+    "name": "status:needs-info",
+    "color": "d4c5f9",
+    "description": "Further information is needed"
+  },
+  {
+    "name": "status:confirmed",
+    "color": "0e8a16",
+    "description": "Issue reproduced or verified"
+  },
+  {
+    "name": "status:investigating",
+    "color": "1d76db",
+    "description": "Root cause under investigation"
+  },
+  {
+    "name": "status:planned",
+    "color": "c5def5",
+    "description": "Accepted for a future change"
+  },
+  {
+    "name": "status:in-progress",
+    "color": "0052cc",
+    "description": "Work in progress"
+  },
+  {
+    "name": "status:fixed",
+    "color": "0e8a16",
+    "description": "Fix implemented"
+  },
+  {
+    "name": "status:upstream-fixed",
+    "color": "5319e7",
+    "description": "Resolved by an official upstream release"
+  },
+  {
+    "name": "status:wont-fix",
+    "color": "ffffff",
+    "description": "Not planned or outside project scope"
+  },
+  {
+    "name": "priority:critical",
+    "color": "b60205",
+    "description": "Crash, data loss or serious security risk"
+  },
+  {
+    "name": "priority:high",
+    "color": "d93f0b",
+    "description": "Major functionality impaired"
+  },
+  {
+    "name": "priority:normal",
+    "color": "fbca04",
+    "description": "Normal priority"
+  },
+  {
+    "name": "priority:low",
+    "color": "c2e0c6",
+    "description": "Minor issue"
+  },
+  {
+    "name": "loader:forge",
+    "color": "f9d0c4",
+    "description": "Minecraft Forge"
+  },
+  {
+    "name": "loader:neoforge",
+    "color": "ffddb7",
+    "description": "NeoForge"
+  },
+  {
+    "name": "loader:fabric",
+    "color": "bfdadc",
+    "description": "Fabric"
+  },
+  {
+    "name": "loader:sinytra",
+    "color": "c5def5",
+    "description": "Sinytra Connector"
+  },
+  {
+    "name": "area:client",
+    "color": "d4c5f9",
+    "description": "Client-side functionality"
+  },
+  {
+    "name": "area:server",
+    "color": "d4c5f9",
+    "description": "Dedicated/integrated server"
+  },
+  {
+    "name": "area:build",
+    "color": "d4c5f9",
+    "description": "Build scripts, tooling and API"
+  },
+  {
+    "name": "project:forge-fixes",
+    "color": "bfd4f2",
+    "description": "Forge Fixes"
+  },
+  {
+    "name": "project:neoforge-fixes",
+    "color": "bfd4f2",
+    "description": "NeoForge Fixes"
+  },
+  {
+    "name": "project:pickup-arrow-2",
+    "color": "bfd4f2",
+    "description": "Pickup Arrow 2"
+  },
+  {
+    "name": "project:no-sneaking-while-eating",
+    "color": "bfd4f2",
+    "description": "No Sneaking While Eating"
+  },
+  {
+    "name": "project:early-core",
+    "color": "bfd4f2",
+    "description": "Early Core"
+  },
+  {
+    "name": "project:early-core-probe",
+    "color": "bfd4f2",
+    "description": "Early Core Probe"
+  },
+  {
+    "name": "project:loader-core",
+    "color": "bfd4f2",
+    "description": "Loader Core"
+  },
+  {
+    "name": "project:classloaderfix",
+    "color": "bfd4f2",
+    "description": "ClassloaderFix"
+  },
+  {
+    "name": "project:functionalgpu",
+    "color": "bfd4f2",
+    "description": "FunctionalGPU API"
+  },
+  {
+    "name": "project:mrf",
+    "color": "bfd4f2",
+    "description": "Multi Resource Framework"
+  },
+  {
+    "name": "project:underground-api",
+    "color": "bfd4f2",
+    "description": "Underground API / Underground Biomes Forged"
+  },
+  {
+    "name": "project:reterraforged-studio",
+    "color": "bfd4f2",
+    "description": "ReTerraForged Studio"
+  },
+  {
+    "name": "project:scena",
+    "color": "bfd4f2",
+    "description": "Scena Minecraft port"
+  },
+  {
+    "name": "project:moddedmc-wiki",
+    "color": "bfd4f2",
+    "description": "ModdedMC Wiki / RF Wiki"
+  },
+  {
+    "name": "project:other",
+    "color": "bfd4f2",
+    "description": "Other ErythroCraft Minecraft project"
+  }
+]

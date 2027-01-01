@@ -46,3 +46,10 @@ Some ErythroCraft projects, including Forge Fixes, address bugs that are **still
 This repository is **public only for issue reporting and community feedback**. Each project's source code may remain in private repositories. Do not include proprietary source files in reports.
 
 **Maintained by ErythroCraft / Hnterix.** Not affiliated with Mojang Studios, Microsoft, Minecraft Forge, NeoForge, or Fabric.
+
+## Label management
+
+Repository labels are centrally defined in [`.github/labels.json`](.github/labels.json).
+A GitHub Actions workflow [Sync issue labels](.github/workflows/sync-labels.yml) creates missing labels and updates existing labels whenever the list changes on `main`; it can also be started manually in **Actions → Sync issue labels → Run workflow**.
+
+It does not delete labels removed from the list. Issue forms automatically assign the appropriate `type:*` label. Project labels are available for triage; selecting a project in the issue form does **not** automatically add the project label (that would require additional automation).

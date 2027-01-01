@@ -1,0 +1,59 @@
+name: Sync issue labels
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/labels.json'
+      - '.github/workflows/sync-labels.yml'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sync-labels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout label definitions
+        uses: actions/checkout@v4
+      - name: Create or update repository labels
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('fs');
+            const labels = JSON.parse(fs.readFileSync('.github/labels.json', 'utf8'));
+            const { owner, repo } = context.repo;
+            const existing = await github.paginate(github.rest.issues.listLabelsForRepo, {
+              owner, repo, per_page: 100
+            });
+            const byName = new Map(existing.map(label => [label.name.toLowerCase(), label]));
+            let created = 0, updated = 0, unchanged = 0;
+            const seen = new Set();
+            for (const label of labels) {
+              if (!label.name || !/^[0-9a-f]{6}$/i.test(label.color)) {
+                throw new Error(`Invalid label definition: ${JSON.stringify(label)}`);
+              }
+              if (seen.has(label.name.toLowerCase())) {
+                throw new Error(`Duplicate label: ${label.name}`);
+              }
+              seen.add(label.name.toLowerCase());
+              const found = byName.get(label.name.toLowerCase());
+              if (!found) {
+                await github.rest.issues.createLabel({ owner, repo, ...label });
+                created++;
+              } else if (found.color.toLowerCase() !== label.color.toLowerCase() ||
+                         (found.description || '') !== (label.description || '') ||
+                         found.name !== label.name) {
+                await github.rest.issues.updateLabel({ owner, repo, name: found.name,
+                  new_name: label.name, color: label.color, description: label.description });
+                updated++;
+              } else {
+                unchanged++;
+              }
+            }
+            core.summary.addHeading('Label synchronization')
+              .addRaw(`Created: ${created}; updated: ${updated}; unchanged: ${unchanged}.`)
+              .addRaw('Labels removed from the list are not deleted from GitHub.')
+              .write();

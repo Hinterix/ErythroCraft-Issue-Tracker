@@ -1,5 +1,6 @@
 name: Bug report
 description: Report reproducible errors in an ErythroCraft Minecraft project.
+labels: ['type:bug']
 title: '[Bug] '
 body:
 - type: markdown
