@@ -95,11 +95,6 @@
     "description": "Fabric"
   },
   {
-    "name": "loader:sinytra",
-    "color": "c5def5",
-    "description": "Sinytra Connector"
-  },
-  {
     "name": "area:client",
     "color": "d4c5f9",
     "description": "Client-side functionality"
@@ -110,11 +105,6 @@
     "description": "Dedicated/integrated server"
   },
   {
-    "name": "area:build",
-    "color": "d4c5f9",
-    "description": "Build scripts, tooling and API"
-  },
-  {
     "name": "project:forge-fixes",
     "color": "bfd4f2",
     "description": "Forge Fixes"
@@ -123,6 +113,11 @@
     "name": "project:neoforge-fixes",
     "color": "bfd4f2",
     "description": "NeoForge Fixes"
+  },
+  {
+    "name": "project:neoforge-fixes",
+    "color": "bfd4f2",
+    "description": "Fabric Fixes"
   },
   {
     "name": "project:pickup-arrow-2",
@@ -167,26 +162,6 @@
   {
     "name": "project:underground-api",
     "color": "bfd4f2",
-    "description": "Underground API / Underground Biomes Forged"
+    "description": "Underground API / Underground Biomes 2"
   },
-  {
-    "name": "project:reterraforged-studio",
-    "color": "bfd4f2",
-    "description": "ReTerraForged Studio"
-  },
-  {
-    "name": "project:scena",
-    "color": "bfd4f2",
-    "description": "Scena Minecraft port"
-  },
-  {
-    "name": "project:moddedmc-wiki",
-    "color": "bfd4f2",
-    "description": "ModdedMC Wiki / RF Wiki"
-  },
-  {
-    "name": "project:other",
-    "color": "bfd4f2",
-    "description": "Other ErythroCraft Minecraft project"
-  }
 ]
