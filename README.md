@@ -4,10 +4,9 @@
 
 ## Open a report
 
-- [Report a bug](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues/new/choose)
-- [Report a compatibility problem](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues/new/choose)
-- [Suggest a feature](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues/new/choose)
-- [View existing reports](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues)
+- [Report a bug](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues/new?template=bug_report.yml)
+- [Report a compatibility problem](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues/new?template=compatibility_report.yml)
+- [Suggest a feature](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues/new?template=feature_request.yml)
 
 Select the **project** in the form. Both published and unreleased Minecraft projects are included. Public listings do not imply that a project has been released.
 
@@ -24,9 +23,6 @@ Select the **project** in the form. Both published and unreleased Minecraft proj
 - FunctionalGPU API
 - Multi Resource Framework (MRF)
 - Underground API / Underground Biomes Forged
-- ReTerraForged Studio
-- Scena (Minecraft port)
-- ModdedMC Wiki / RF Wiki
 - Other ErythroCraft Minecraft project
 
 ## Guidelines
