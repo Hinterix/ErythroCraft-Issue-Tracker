@@ -4,10 +4,10 @@
 
 ## Open a report
 
-- [Report a bug](https://github.com/ErythroCraft/Issue-Tracker/issues/new/choose)
-- [Report a compatibility problem](https://github.com/ErythroCraft/Issue-Tracker/issues/new/choose)
-- [Suggest a feature](https://github.com/ErythroCraft/Issue-Tracker/issues/new/choose)
-- [View existing reports](https://github.com/ErythroCraft/Issue-Tracker/issues)
+- [Report a bug](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues/new/choose)
+- [Report a compatibility problem](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues/new/choose)
+- [Suggest a feature](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues/new/choose)
+- [View existing reports](https://github.com/Hinterix/ErythroCraft-Issue-Tracker/issues)
 
 Select the **project** in the form. Both published and unreleased Minecraft projects are included. Public listings do not imply that a project has been released.
 
