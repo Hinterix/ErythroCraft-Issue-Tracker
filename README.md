@@ -14,15 +14,16 @@ Select the **project** in the form. Both published and unreleased Minecraft proj
 
 - Forge Fixes
 - NeoForge Fixes
-- Pickup Arrow 2
-- No Sneaking While Eating
+- Fabric Fixes
 - Early Core
 - Early Core Probe
 - Loader Core
 - ClassloaderFix
 - FunctionalGPU API
+- Pickup Arrow 2
+- Underground API / Underground Biomes 2
 - Multi Resource Framework (MRF)
-- Underground API / Underground Biomes Forged
+- No Sneaking While Eating
 - Other ErythroCraft Minecraft project
 
 ## Guidelines
